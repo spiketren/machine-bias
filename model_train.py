@@ -1,7 +1,7 @@
 from keras.models import Sequential, load_model
-from keras.layers.core import Dense, Dropout, Flatten, Activation
-from keras.layers.convolutional import Conv2D, MaxPooling2D
-from keras.layers.normalization import BatchNormalization
+from keras.layers import Dense, Dropout, Flatten, Activation
+from keras.layers import Conv2D, MaxPooling2D
+from keras.layers import BatchNormalization
 import os, cv2, csv, numpy as np
 
 def shape_of_array(arr):
@@ -32,6 +32,7 @@ def load_image_data(filedir):
     img_data = np.array(image_data_list)
     img_data = img_data.astype('float32')
     img_data /= 255.0
+    label = np.array(label)
     return img_data, label
 
 
