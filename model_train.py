@@ -32,6 +32,7 @@ def load_image_data(filedir):
     img_data = np.array(image_data_list)
     img_data = img_data.astype('float32')
     img_data /= 255.0
+    label = np.array(label)
     return img_data, label
 
 
